@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Onur Alp Çulha</title>
+  <meta name="description" content="Onur Alp Çulha – M.Sc. Computer Engineering student at RWTH Aachen University, Computer Vision Group.">
+  <style>
+    :root {
+      --text: #1f2328;
+      --muted: #5b6470;
+      --link: #1a5fb4;
+      --line: #e3e6ea;
+      --bg-soft: #f6f7f9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--text);
+      background: #fff;
+    }
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 860px; margin: 0 auto; padding: 48px 24px 64px; }
+
+    /* Header */
+    .header { display: flex; gap: 36px; align-items: center; }
+    .header-text { flex: 1; }
+    .name { font-size: 34px; font-weight: 600; margin: 0 0 6px; letter-spacing: -0.3px; }
+    .role { color: var(--muted); margin: 0 0 18px; }
+    .bio p { margin: 0 0 12px; }
+    .links { margin-top: 14px; font-size: 15px; }
+    .links a { margin-right: 4px; }
+    .links .sep { color: #b8bec6; margin: 0 6px 0 2px; }
+    .photo {
+      width: 200px; height: 200px; flex-shrink: 0;
+      border-radius: 50%; object-fit: cover;
+      background: var(--bg-soft);
+    }
+    .photo-fallback {
+      width: 200px; height: 200px; flex-shrink: 0; border-radius: 50%;
+      background: var(--bg-soft); color: #9aa3ad;
+      display: none; align-items: center; justify-content: center;
+      font-size: 48px; font-weight: 600; letter-spacing: 1px;
+    }
+
+    /* Sections */
+    h2 {
+      font-size: 22px; font-weight: 600; margin: 48px 0 16px;
+      padding-bottom: 6px; border-bottom: 1px solid var(--line);
+    }
+    .news { list-style: none; padding: 0; margin: 0; }
+    .news li { display: flex; gap: 16px; margin-bottom: 8px; }
+    .news .date { color: var(--muted); min-width: 82px; font-variant-numeric: tabular-nums; }
+
+    /* Research entries */
+    .entry { display: flex; gap: 24px; margin-bottom: 28px; align-items: flex-start; }
+    .thumb {
+      width: 200px; height: 130px; flex-shrink: 0;
+      border-radius: 6px; object-fit: cover;
+      background: var(--bg-soft); border: 1px solid var(--line);
+    }
+    .thumb-fallback {
+      width: 200px; height: 130px; flex-shrink: 0; border-radius: 6px;
+      background: var(--bg-soft); border: 1px solid var(--line);
+      display: none; align-items: center; justify-content: center;
+      color: #9aa3ad; font-size: 13px; text-align: center; padding: 8px;
+    }
+    .entry-body { flex: 1; }
+    .title { font-weight: 600; font-size: 17px; line-height: 1.4; }
+    .authors { margin: 4px 0 2px; }
+    .authors .me { font-weight: 600; }
+    .venue { font-style: italic; color: var(--muted); }
+    .entry-links { margin-top: 4px; font-size: 15px; }
+    .desc { margin: 8px 0 0; font-size: 15px; }
+    .tag {
+      display: inline-block; font-size: 12px; font-weight: 600;
+      color: #8a5a00; background: #fff4d6; border-radius: 4px;
+      padding: 1px 7px; margin-left: 6px; vertical-align: 2px;
+    }
+
+    /* Simple lists */
+    .item { margin-bottom: 16px; }
+    .item-head { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    .item-head .when { color: var(--muted); }
+    .item p { margin: 2px 0 0; }
+
+    footer { margin-top: 56px; font-size: 13px; color: #9aa3ad; text-align: center; }
+
+    @media (max-width: 640px) {
+      .container { padding: 32px 18px 48px; }
+      .header { flex-direction: column-reverse; align-items: flex-start; gap: 20px; }
+      .photo, .photo-fallback { width: 140px; height: 140px; }
+      .entry { flex-direction: column; gap: 12px; }
+      .thumb, .thumb-fallback { width: 100%; height: 180px; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <!-- ===================== HEADER ===================== -->
+  <div class="header">
+    <div class="header-text">
+      <h1 class="name">Onur Alp Çulha</h1>
+      <p class="role">M.Sc. Computer Engineering · RWTH Aachen University</p>
+      <div class="bio">
+        <p>
+          I am a master's student in Computer Engineering at
+          <a href="https://www.rwth-aachen.de/">RWTH Aachen University</a>
+          and a student researcher in the
+          <a href="https://www.vision.rwth-aachen.de/">Computer Vision Group</a>
+          of Prof. Bastian Leibe. My master's thesis is on
+          <em>fine-grained semantic alignment for text-to-motion diffusion models</em>.
+        </p>
+        <p>
+          My research interests include human motion generation, motion understanding,
+          and human pose estimation. Before RWTH, I received my B.Sc. in Electrical and
+          Electronics Engineering from <a href="https://www.bilkent.edu.tr/">Bilkent University</a>.
+        </p>
+      </div>
+      <div class="links">
+        <a href="https://scholar.google.com/citations?user=gTMYH7wAAAAJ">Google Scholar</a><span class="sep">/</span>
+        <a href="https://github.com/onuralpculha">GitHub</a><span class="sep">/</span>
+        <a href="https://www.linkedin.com/in/onur-alp-%C3%A7ulha-8739ba195">LinkedIn</a>
+      </div>
+    </div>
+    <img class="photo" src="https://github.com/onuralpculha.png" alt="Onur Alp Çulha"
+         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+    <div class="photo-fallback">OAÇ</div>
+  </div>
+
+  <!-- ===================== NEWS ===================== -->
+  <h2>News</h2>
+  <ul class="news">
+    <li><span class="date">2026</span><span>Our paper <em>AstroPIE-53</em> was accepted at SPAICE 2026.</span></li>
+    <li><span class="date">2025</span><span>Our paper on foundation models for gesture recognition was published at IEEE RO-MAN 2025.</span></li>
+    <li><span class="date">Feb 2025</span><span>My patent on real-time running detection was registered by TURKPATENT.</span></li>
+    <li><span class="date">Jan 2025</span><span>Joined the Computer Vision Group at RWTH Aachen as a student researcher.</span></li>
+    <li><span class="date">Oct 2024</span><span>Started my M.Sc. in Computer Engineering at RWTH Aachen University.</span></li>
+  </ul>
+
+  <!-- ===================== RESEARCH ===================== -->
+  <h2>Research</h2>
+
+  <div class="entry">
+    <img class="thumb" src="images/thesis.png" alt="Laterality in text-to-motion generation"
+         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+    <div class="thumb-fallback">thesis.png</div>
+    <div class="entry-body">
+      <div class="title">Fine-Grained Semantic Alignment for Text-to-Motion Diffusion Models <span class="tag">Ongoing</span></div>
+      <div class="authors"><span class="me">Onur Alp Çulha</span></div>
+      <div class="venue">Master's Thesis, RWTH Aachen University, supervised by Prof. Bastian Leibe</div>
+      <p class="desc">
+        Text-to-motion diffusion models often confuse which side of the body should perform a motion.
+        I study why this happens and how laterality-aware supervision can make generated motions
+        follow left/right instructions more faithfully.
+      </p>
+    </div>
+  </div>
+
+  <div class="entry">
+    <img class="thumb" src="images/astropie.png" alt="AstroPIE-53"
+         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+    <div class="thumb-fallback">astropie.png</div>
+    <div class="entry-body">
+      <div class="title">AstroPIE-53: Towards Understanding Failure Modes of Human Pose Estimation in Space</div>
+      <div class="authors">
+        S. Käs, M. Flaig, L. Woyke, O. Ömeroğlu, F. Krueckel, <span class="me">O. A. Çulha</span>, B. Leibe
+      </div>
+      <div class="venue">Conference on AI in and for Space (SPAICE), 2026</div>
+      <div class="entry-links"><a href="#">Paper</a></div>
+    </div>
+  </div>
+
+  <div class="entry">
+    <img class="thumb" src="images/nugget.png" alt="Gesture recognition in HRI"
+         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+    <div class="thumb-fallback">nugget.png</div>
+    <div class="entry-body">
+      <div class="title">How do Foundation Models Compare to Skeleton-Based Approaches for Gesture Recognition in Human-Robot Interaction?</div>
+      <div class="authors">
+        S. Käs, A. Burenko, L. Markert, <span class="me">O. A. Çulha</span>, D. Mack, T. Linder, B. Leibe
+      </div>
+      <div class="venue">IEEE International Conference on Robot and Human Interactive Communication (RO-MAN), 2025</div>
+      <div class="entry-links"><a href="#">Paper</a></div>
+    </div>
+  </div>
+
+  <!-- ===================== PATENT & AWARDS ===================== -->
+  <h2>Patent &amp; Awards</h2>
+  <div class="item">
+    <div class="item-head"><strong>A Method for Real-Time Running Detection and Tracking in Video Footage</strong><span class="when">Registered Feb 2025</span></div>
+    <p>Y. C. Bilge, <strong>O. A. Çulha</strong>. Turkish Patent and Trademark Office, No. 2023 013301.</p>
+  </div>
+  <div class="item">
+    <div class="item-head"><strong>Youngest Inventor Award</strong><span class="when">HAVELSAN &amp; TURKPATENT</span></div>
+    <p>Received for the patent application above.</p>
+  </div>
+  <div class="item">
+    <div class="item-head"><strong>Entrepreneurship Award</strong><span class="when">Bilkent University</span></div>
+  </div>
+  <div class="item">
+    <div class="item-head"><strong>Industrial Research Projects Support Grant</strong><span class="when">TÜBİTAK</span></div>
+  </div>
+
+  <!-- ===================== EXPERIENCE ===================== -->
+  <h2>Experience</h2>
+  <div class="item">
+    <div class="item-head"><strong>Student Researcher, Computer Vision Group, RWTH Aachen University</strong><span class="when">Jan 2025 – Present</span></div>
+    <p>Pose estimation, gesture recognition, motion captioning and motion generation.</p>
+  </div>
+  <div class="item">
+    <div class="item-head"><strong>Intern, HAVELSAN</strong><span class="when">Aug 2023 – Sep 2023</span></div>
+    <p>Real-time detection and tracking of running people in surveillance videos, which led to a patent.</p>
+  </div>
+  <div class="item">
+    <div class="item-head"><strong>Intern, UMRAM (National Magnetic Resonance Research Center)</strong><span class="when">Jun 2022 – Jul 2022</span></div>
+    <p>Actuator design for magnetic resonance elastography experiments.</p>
+  </div>
+  <div class="item">
+    <div class="item-head"><strong>Teaching Assistant, Bilkent University</strong><span class="when">Jan 2022 – Jun 2022</span></div>
+    <p>EEE-102 Introduction to Digital Design.</p>
+  </div>
+
+  <footer>Last updated: December 2026</footer>
+</div>
+
+</body>
+</html>
