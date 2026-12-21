@@ -57,18 +57,7 @@
     .news .date { color: var(--muted); min-width: 82px; font-variant-numeric: tabular-nums; }
 
     /* Research entries */
-    .entry { display: flex; gap: 24px; margin-bottom: 28px; align-items: flex-start; }
-    .thumb {
-      width: 200px; height: 130px; flex-shrink: 0;
-      border-radius: 6px; object-fit: cover;
-      background: var(--bg-soft); border: 1px solid var(--line);
-    }
-    .thumb-fallback {
-      width: 200px; height: 130px; flex-shrink: 0; border-radius: 6px;
-      background: var(--bg-soft); border: 1px solid var(--line);
-      display: none; align-items: center; justify-content: center;
-      color: #9aa3ad; font-size: 13px; text-align: center; padding: 8px;
-    }
+    .entry { margin-bottom: 24px; }
     .entry-body { flex: 1; }
     .title { font-weight: 600; font-size: 17px; line-height: 1.4; }
     .authors { margin: 4px 0 2px; }
@@ -94,8 +83,6 @@
       .container { padding: 32px 18px 48px; }
       .header { flex-direction: column-reverse; align-items: flex-start; gap: 20px; }
       .photo, .photo-fallback { width: 140px; height: 140px; }
-      .entry { flex-direction: column; gap: 12px; }
-      .thumb, .thumb-fallback { width: 100%; height: 180px; }
     }
   </style>
 </head>
@@ -147,9 +134,6 @@
   <h2>Research</h2>
 
   <div class="entry">
-    <img class="thumb" src="images/thesis.png" alt="Laterality in text-to-motion generation"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-    <div class="thumb-fallback">thesis.png</div>
     <div class="entry-body">
       <div class="title">Fine-Grained Semantic Alignment for Text-to-Motion Diffusion Models <span class="tag">Ongoing</span></div>
       <div class="authors"><span class="me">Onur Alp Çulha</span></div>
@@ -163,9 +147,6 @@
   </div>
 
   <div class="entry">
-    <img class="thumb" src="images/astropie.png" alt="AstroPIE-53"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-    <div class="thumb-fallback">astropie.png</div>
     <div class="entry-body">
       <div class="title">AstroPIE-53: Towards Understanding Failure Modes of Human Pose Estimation in Space</div>
       <div class="authors">
@@ -177,9 +158,6 @@
   </div>
 
   <div class="entry">
-    <img class="thumb" src="images/nugget.png" alt="Gesture recognition in HRI"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-    <div class="thumb-fallback">nugget.png</div>
     <div class="entry-body">
       <div class="title">How do Foundation Models Compare to Skeleton-Based Approaches for Gesture Recognition in Human-Robot Interaction?</div>
       <div class="authors">
